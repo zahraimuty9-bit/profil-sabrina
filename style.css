@@ -1,0 +1,87 @@
+</> CSS
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f3ff;
+    color: #453653;
+    line-height: 1.7;
+}
+
+header {
+    background: #8e6bbd;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+nav {
+    background: #76539f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe5fa;
+}
+
+section {
+    padding: 55px 10%;
+}
+
+h2 {
+    color: #8059a8;
+    margin-bottom: 15px;
+}
+
+.hero {
+    text-align: center;
+    background: #eadcf8;
+    padding: 75px 15px;
+}
+
+.hero h1 {
+    font-size: 35px;
+    color: #67458c;
+}
+
+.kartu {
+    background: white;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+footer {
+    background: #76539f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
